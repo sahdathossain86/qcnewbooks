@@ -1,5 +1,5 @@
 <div>
-  <h1>Budgeted Income Statement</h1>
+  <h1 class="text-red-900">Budgeted Income Statement</h1>
 </div>
   <div>
     <span>Gross Revenue</span>
